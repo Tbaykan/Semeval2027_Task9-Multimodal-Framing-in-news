@@ -1,0 +1,172 @@
+BOLUM 1: ORIJINAL DENGELI SPLIT SONUCLARI (16 TRAIN / 4 TEST)
+Task 2a (th=0.45) -> EM: 0.5000 | P: 0.5000 | R: 0.5000 | Micro-F1: 0.5000
+Task 2b (th=0.25) -> EM: 0.5000 | P: 0.6000 | R: 0.7500 | Micro-F1: 0.6667
+
+Test Gorsel 1 [PT - PT_TRAIL_1.jpg]
+  Haber Ozeti          : Adeptos de cinco países qualificados para o Mundial enfrentam cauções até 13 mil euros   Uma nova política de vistos dos...
+  Gercek (Image GT)    : ('Political',)
+  Task 2a (Sadece Img) : ('Political',)
+  Task 2b (Multimodal) : ('Political',)
+
+Test Gorsel 2 [RU - RU_TRAIL_4.jpg]
+  Haber Ozeti          : Главное из выступления Владимира Путина на совещании по экономическим вопросам   Президент РФ Владимир Путин на совещани...
+  Gercek (Image GT)    : ('Political',)
+  Task 2a (Sadece Img) : ('Political',)
+  Task 2b (Multimodal) : ('Political',)
+
+Test Gorsel 3 [RU - RU_TRAIL_5.jpg]
+  Haber Ozeti          : Стало известно о подготовке США к расширению операции против Ирана   WSJ: США наращивают военное присутствие на Ближнем ...
+  Gercek (Image GT)    : ('Security_and_defense',)
+  Task 2a (Sadece Img) : ('Crime_and_punishment',)
+  Task 2b (Multimodal) : ('Crime_and_punishment', 'Security_and_defense')
+
+Test Gorsel 4 [EN - EN_TRAIL_5.png]
+  Haber Ozeti          : Cabinet moves to make psychological abuse a crime for first time  The Dutch cabinet wants to make coercive control and p...
+  Gercek (Image GT)    : ('Public_opinion',)
+  Task 2a (Sadece Img) : ('Cultural_identity',)
+  Task 2b (Multimodal) : ('Crime_and_punishment',)
+
+BOLUM 2: TUM 20 GORSEL 5-FOLD STRES TESTI (ONCESI vs FEW-SHOT MIXUP)
+Task 2a (Ham 5-Fold)               -> EM: 0.1500 | P: 0.2381 | R: 0.2174 | Micro-F1: 0.2273
+Task 2b (Ham 5-Fold - Oncesi)      -> EM: 0.2500 | P: 0.3333 | R: 0.3043 | Micro-F1: 0.3182
+Task 2b (Few-Shot Mixup - Sonrasi) -> EM: 0.2500 | P: 0.3500 | R: 0.3043 | Micro-F1: 0.3256
+
+Gorsel 01 [BG - BG_TRAIL_4.jpg]
+  Haber Ozeti              : Прокуратурата обвини Георги Енев за измама с кремации   След 11-месечно разследване е внесен обвинителен акт срещу Георг...
+  Gercek (Image GT)        : ('Crime_and_punishment',)
+  Task 2a (Sadece Gorsel)  : ('Security_and_defense',)
+  Task 2b (Ham 5-Fold)     : ('Security_and_defense',)
+  Task 2b (Few-Shot Mixup) : ('Security_and_defense',)
+
+Gorsel 02 [BG - BG_TRAIL_3.jpg]
+  Haber Ozeti              : Протест в подкрепа на битите спешни медици от Петрич   Протест в подкрепа на спешните медици от град Петрич, към които м...
+  Gercek (Image GT)        : ('Health_and_safety', 'Public_opinion')
+  Task 2a (Sadece Gorsel)  : ('Health_and_safety', 'Quality_of_life')
+  Task 2b (Ham 5-Fold)     : ('Health_and_safety', 'Political')
+  Task 2b (Few-Shot Mixup) : ('Health_and_safety',)
+
+Gorsel 03 [PT - PT_TRAIL_5.jpg]
+  Haber Ozeti              : Sindicato dos Técnicos de Migração alerta Belém para discurso de ódio contra imigrantes e pede reforço da AIMA nos consu...
+  Gercek (Image GT)        : ('Cultural_identity',)
+  Task 2a (Sadece Gorsel)  : ('Political',)
+  Task 2b (Ham 5-Fold)     : ('Political',)
+  Task 2b (Few-Shot Mixup) : ('Political',)
+
+Gorsel 04 [EN - EN_TRAIL_2.png]
+  Haber Ozeti              : Indonesia's new penal code takes effect, marking historic break with colonial law  JAKARTA, Indonesia (AP) - Indonesia o...
+  Gercek (Image GT)        : ('Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation', 'Political')
+  Task 2a (Sadece Gorsel)  : ('Political',)
+  Task 2b (Ham 5-Fold)     : ('Political',)
+  Task 2b (Few-Shot Mixup) : ('Political',)
+
+Gorsel 05 [RU - RU_TRAIL_2.jpg]
+  Haber Ozeti              : Брюссель оштрафовал AliExpress на 550 млн евро за нарушение закона о цифровых услугах   Европейская комиссия наложила на...
+  Gercek (Image GT)        : ('Capacity_and_resources',)
+  Task 2a (Sadece Gorsel)  : ('Crime_and_punishment',)
+  Task 2b (Ham 5-Fold)     : ('Crime_and_punishment',)
+  Task 2b (Few-Shot Mixup) : ('Crime_and_punishment',)
+
+Gorsel 06 [RU - RU_TRAIL_3.webp]
+  Haber Ozeti              : У переболевших COVID выявили новое последствие инфекции   Перенесшие COVID-19 страдают от повреждения глазных нервов   У...
+  Gercek (Image GT)        : ('Health_and_safety',)
+  Task 2a (Sadece Gorsel)  : ('Security_and_defense',)
+  Task 2b (Ham 5-Fold)     : ('Public_opinion',)
+  Task 2b (Few-Shot Mixup) : ('Public_opinion',)
+
+Gorsel 07 [EN - EN_TRAIL_1.png]
+  Haber Ozeti              : German lawmakers approve healthcare shake-up aimed at taming costs  BERLIN, July 10 (Reuters) - Germany's upper house ga...
+  Gercek (Image GT)        : ('Political',)
+  Task 2a (Sadece Gorsel)  : ('Political',)
+  Task 2b (Ham 5-Fold)     : ('Political',)
+  Task 2b (Few-Shot Mixup) : ('Political',)
+
+Gorsel 08 [EN - EN_TRAIL_4.png]
+  Haber Ozeti              : An extra 229,000 deaths: Is that the cost of US-UK drugs deal?  Research finds that pharmaceutical trade deal requiring ...
+  Gercek (Image GT)        : ('Political',)
+  Task 2a (Sadece Gorsel)  : ('Political',)
+  Task 2b (Ham 5-Fold)     : ('Political',)
+  Task 2b (Few-Shot Mixup) : ('Political',)
+
+Gorsel 09 [BG - BG_TRAIL_5.jpg]
+  Haber Ozeti              : България се превръща в лудница: Психично болни масово тормозят съседи и близките си, никой не ги лекува   Впоследните го...
+  Gercek (Image GT)        : ('Health_and_safety', 'Quality_of_life')
+  Task 2a (Sadece Gorsel)  : ('Cultural_identity',)
+  Task 2b (Ham 5-Fold)     : ('Public_opinion',)
+  Task 2b (Few-Shot Mixup) : ('Public_opinion',)
+
+Gorsel 10 [EN - EN_TRAIL_3.png]
+  Haber Ozeti              : Chat Control 1.0 passed the European Parliament - through the back door  A loophole in parliamentary procedure allowed M...
+  Gercek (Image GT)        : ()
+  Task 2a (Sadece Gorsel)  : ('Crime_and_punishment',)
+  Task 2b (Ham 5-Fold)     : ('Political',)
+  Task 2b (Few-Shot Mixup) : ('Quality_of_life',)
+
+Gorsel 11 [RU - RU_TRAIL_1.jpg]
+  Haber Ozeti              : Австралия официально подтвердила наступление Эль-Ниньо   Метеорологическое бюро Австралии официально объявило о том, что...
+  Gercek (Image GT)        : ()
+  Task 2a (Sadece Gorsel)  : ('Political',)
+  Task 2b (Ham 5-Fold)     : ('Political',)
+  Task 2b (Few-Shot Mixup) : ('Cultural_identity',)
+
+Gorsel 12 [PT - PT_TRAIL_3.jpg]
+  Haber Ozeti              : CHEGA quer classificar PCC como organização terrorista   O CHEGA apresentou um projeto de resolução que recomenda ao Gov...
+  Gercek (Image GT)        : ('Crime_and_punishment', 'Security_and_defense')
+  Task 2a (Sadece Gorsel)  : ('Cultural_identity',)
+  Task 2b (Ham 5-Fold)     : ('Cultural_identity',)
+  Task 2b (Few-Shot Mixup) : ('Public_opinion',)
+
+Gorsel 13 [BG - BG_TRAIL_1.jpg]
+  Haber Ozeti              : Създателят на World Wide Web предупреди за последиците от изкуствения интелект   Тим Бърнърс-Лий, създателят на World Wi...
+  Gercek (Image GT)        : ('Security_and_defense',)
+  Task 2a (Sadece Gorsel)  : ('Crime_and_punishment',)
+  Task 2b (Ham 5-Fold)     : ('Quality_of_life',)
+  Task 2b (Few-Shot Mixup) : ('Quality_of_life',)
+
+Gorsel 14 [PT - PT_TRAIL_4.jpg]
+  Haber Ozeti              : Greve da função pública com 65% de adesão, diz sindicato   A paralisação, convocada pela Federação Nacional de Sindicato...
+  Gercek (Image GT)        : ('Quality_of_life',)
+  Task 2a (Sadece Gorsel)  : ('Health_and_safety',)
+  Task 2b (Ham 5-Fold)     : ('Political',)
+  Task 2b (Few-Shot Mixup) : ('Political',)
+
+Gorsel 15 [PT - PT_TRAIL_2.jpg]
+  Haber Ozeti              : Mutilação genital feminina atinge máximo da última década em Portugal   Direção-Geral da Saúde registou 292 casos em 202...
+  Gercek (Image GT)        : ('Cultural_identity',)
+  Task 2a (Sadece Gorsel)  : ('Security_and_defense',)
+  Task 2b (Ham 5-Fold)     : ('Cultural_identity',)
+  Task 2b (Few-Shot Mixup) : ('Cultural_identity',)
+
+Gorsel 16 [BG - BG_TRAIL_2.jpg]
+  Haber Ozeti              : Лихвари склонявали длъжници да гласуват за определена партия   Полицията разследва два нови случая с търговия на вот в Б...
+  Gercek (Image GT)        : ('Crime_and_punishment',)
+  Task 2a (Sadece Gorsel)  : ('Political',)
+  Task 2b (Ham 5-Fold)     : ('Capacity_and_resources',)
+  Task 2b (Few-Shot Mixup) : ('Capacity_and_resources',)
+
+Gorsel 17 [PT - PT_TRAIL_1.jpg]
+  Haber Ozeti              : Adeptos de cinco países qualificados para o Mundial enfrentam cauções até 13 mil euros   Uma nova política de vistos dos...
+  Gercek (Image GT)        : ('Political',)
+  Task 2a (Sadece Gorsel)  : ('Public_opinion',)
+  Task 2b (Ham 5-Fold)     : ('Political',)
+  Task 2b (Few-Shot Mixup) : ('Political',)
+
+Gorsel 18 [RU - RU_TRAIL_4.jpg]
+  Haber Ozeti              : Главное из выступления Владимира Путина на совещании по экономическим вопросам   Президент РФ Владимир Путин на совещани...
+  Gercek (Image GT)        : ('Political',)
+  Task 2a (Sadece Gorsel)  : ('Political',)
+  Task 2b (Ham 5-Fold)     : ('Political',)
+  Task 2b (Few-Shot Mixup) : ('Political',)
+
+Gorsel 19 [RU - RU_TRAIL_5.jpg]
+  Haber Ozeti              : Стало известно о подготовке США к расширению операции против Ирана   WSJ: США наращивают военное присутствие на Ближнем ...
+  Gercek (Image GT)        : ('Security_and_defense',)
+  Task 2a (Sadece Gorsel)  : ('Political',)
+  Task 2b (Ham 5-Fold)     : ('Crime_and_punishment',)
+  Task 2b (Few-Shot Mixup) : ('Crime_and_punishment',)
+
+Gorsel 20 [EN - EN_TRAIL_5.png]
+  Haber Ozeti              : Cabinet moves to make psychological abuse a crime for first time  The Dutch cabinet wants to make coercive control and p...
+  Gercek (Image GT)        : ('Public_opinion',)
+  Task 2a (Sadece Gorsel)  : ('Political',)
+  Task 2b (Ham 5-Fold)     : ('Crime_and_punishment',)
+  Task 2b (Few-Shot Mixup) : ('Crime_and_punishment',)

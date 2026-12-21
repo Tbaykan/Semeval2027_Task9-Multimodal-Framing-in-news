@@ -1,0 +1,1001 @@
+====================================================================
+SEMEVAL MULTILINGUAL FRAMING PREDICTION LOG (Threshold = 0.45)
+Toplam Paragraf: 249 | Exact Match: 0.3052 | Precision: 0.6149 | Recall: 0.4691 | Micro-F1: 0.5322
+====================================================================
+
+Paragraf 1 [EN - EN_TRAIL_11.txt]: German lawmakers approve healthcare shake-up aimed at taming costs
+  Gerçek (GT) : ('Economic', 'Health_and_safety', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Economic', 'Quality_of_life')
+--------------------------------------------------------------------
+Paragraf 2 [EN - EN_TRAIL_11.txt]: BERLIN, July 10 (Reuters) - Germany's upper house gave final parliamentary approval on Friday to a bill ‌aimed at reining in health insurance costs, despite fierce criticism from drugmakers who say the measures will deter pharmaceutical industry investment in the country.  Drugmakers including Eli Lilly, AstraZeneca, Pfizer and Merck KGaA have said the proposals send the wrong signal as Europe seeks to compete with ​the U.S. and China for life sciences investment in research and manufacturing.
+  Gerçek (GT) : ('Economic', 'External_regulation_and_reputation', 'Health_and_safety', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Economic', 'Health_and_safety', 'Policy_prescription_and_evaluation', 'Political', 'Quality_of_life')
+--------------------------------------------------------------------
+Paragraf 3 [EN - EN_TRAIL_11.txt]: Containing health insurance costs, which are shared ​by workers and employers, is a key part of Chancellor Friedrich Merz's effort to revive Germany's ⁠economy by reducing financial and administrative burdens on businesses.  "After years of rising health insurance contributions, we have finally created ​the basis for stable finances in the statutory health insurance (system)," Health Minister Nina Warken said.  The system covers most of the ​population and is funded primarily through payroll contributions, split between employees and employers.  As costs rise, higher contribution rates increase labour costs for companies and reduce workers' take-home pay, making healthcare financing both an economic and political issue.
+  Gerçek (GT) : ('Economic', 'Health_and_safety', 'Political', 'Quality_of_life')
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 4 [EN - EN_TRAIL_11.txt]: "In short: We are not cutting across the entire ​system, but limiting future increases to the development of the overall economy," Warken said. "That is a responsible way to handle ​insured persons' contribution money."  The healthcare reform is part of a long-awaited broader economic package announced by the government last week.  DRUGMAKERS OPPOSE THE CHANGE  The ‌legislation ⁠aims to narrow a growing funding gap in the health system through higher mandatory rebates from drugmakers, tighter limits on hospital cost increases and changes to payments for a range of health services.  "The law in its current form will become a political boomerang," said Wolfgang Grosse Entrup, head of Germany's VCI chemical industry association.
+  Gerçek (GT) : ('Economic', 'Policy_prescription_and_evaluation', 'Political')
+  Tahmin      : ('Economic', 'Health_and_safety', 'Policy_prescription_and_evaluation', 'Quality_of_life')
+--------------------------------------------------------------------
+Paragraf 5 [EN - EN_TRAIL_11.txt]: "In an economically difficult phase, the competitiveness ​of Germany as a pharmaceutical ​location is being deliberately ⁠put at risk because the fear of genuine reforms of the welfare state is too great," he added.  The pharmaceutical industry has objected in particular to an increase in the statutory ​manufacturer discount to 15.5%, a higher rebate on patented vaccines and a price freeze ​for those vaccines ⁠from 2027 to 2030.  German drugmaker Merck KGaA (MRCG.DE), opens new tab called the legislation "a hard blow to Germany's pharmaceutical sector".  "It endangers patient care, harms the development of new medicines, and weakens Germany's position as an innovation hub," the company said in a statement.
+  Gerçek (GT) : ('Economic', 'Health_and_safety', 'Policy_prescription_and_evaluation', 'Quality_of_life')
+  Tahmin      : ('Economic', 'External_regulation_and_reputation', 'Health_and_safety', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 6 [EN - EN_TRAIL_11.txt]: AstraZeneca (AZN.L), opens new tab said the changes ⁠would lead ​to reduced access to medicines for patients, less clinical research and ​a shift of production "to other countries that value innovation".  "This is not a signal for the future," said Alexandra Bishop, the company's president for Germany.  ($1 = 0.8747 ​euros
+  Gerçek (GT) : ('Economic', 'Health_and_safety', 'Quality_of_life')
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 7 [EN - EN_TRAIL_21.txt]: Indonesia's new penal code takes effect, marking historic break with colonial law
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence',)
+  Tahmin      : ('Policy_prescription_and_evaluation',)
+--------------------------------------------------------------------
+Paragraf 8 [EN - EN_TRAIL_21.txt]: JAKARTA, Indonesia (AP) - Indonesia on Friday began enforcing its newly ratified penal code, replacing a Dutch-era criminal law that had governed the country for more than 80 years and marking a major shift in its legal landscape.
+  Gerçek (GT) : ('Cultural_identity', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('External_regulation_and_reputation', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 9 [EN - EN_TRAIL_21.txt]: Since proclaiming independence in 1945, the Southeast Asian country had continued to operate under a colonial framework widely criticized as outdated and misaligned with Indonesia's social values. Efforts to revise the code stalled for decades as lawmakers debated how to balance human rights, religious norms and local traditions in the world's most populous Muslim-majority nation.
+  Gerçek (GT) : ('Cultural_identity', 'Morality')
+  Tahmin      : ('External_regulation_and_reputation', 'Political')
+--------------------------------------------------------------------
+Paragraf 10 [EN - EN_TRAIL_21.txt]: The 345-page Indonesian Penal Code, known as the KUHP, was passed in 2022. At the time, then-U.S. State Department spokesperson Ned Price said the U.S. was "closely monitoring the revised criminal code" of its democratic partner.
+  Gerçek (GT) : ('Crime_and_punishment', 'External_regulation_and_reputation', 'Political')
+  Tahmin      : ('Policy_prescription_and_evaluation',)
+--------------------------------------------------------------------
+Paragraf 11 [EN - EN_TRAIL_21.txt]: It criminalizes sex outside marriage and reintroduces penalties for insulting the president and state institutions. It comes into force following a three-year transition period.
+  Gerçek (GT) : ('Crime_and_punishment', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Crime_and_punishment', 'Morality')
+--------------------------------------------------------------------
+Paragraf 12 [EN - EN_TRAIL_21.txt]: Moving away from a colonial framework
+  Gerçek (GT) : ('Cultural_identity',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 13 [EN - EN_TRAIL_21.txt]: A previously revised code was poised for passage in 2019, but then-President Joko Widodo urged lawmakers to delay a vote amid mounting public criticism that led to nationwide protests involving tens of thousands of people.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation', 'Political', 'Public_opinion')
+  Tahmin      : ('Policy_prescription_and_evaluation', 'Public_opinion')
+--------------------------------------------------------------------
+Paragraf 14 [EN - EN_TRAIL_21.txt]: Opponents said it contained articles that discriminated against minorities and that the legislative process lacked transparency.
+  Gerçek (GT) : ('Fairness_and_equality', 'Morality', 'Political')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 15 [EN - EN_TRAIL_21.txt]: A parliamentary task force finalized the bill in November 2022 and lawmakers unanimously approved it a month later in what the government called a "historic step."
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 16 [EN - EN_TRAIL_21.txt]: The enforcement of the new penal code marks "the end of the colonial criminal law era and the beginning of a more humane, modern, and just legal system rooted in Indonesian culture," said Coordinating Minister for Law, Human Rights, Immigration, and Corrections Yusril Ihza Mahendra.
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 17 [EN - EN_TRAIL_21.txt]: "This is a historic moment for the Indonesian nation," Mahendra said in a statement on Friday.
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 18 [EN - EN_TRAIL_21.txt]: He said the old code based on Dutch law is "no longer relevant to the dynamics of modern Indonesian society."
+  Gerçek (GT) : ('Cultural_identity',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 19 [EN - EN_TRAIL_21.txt]: Provisions under scrutiny
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 20 [EN - EN_TRAIL_21.txt]: Under the amended code, sex outside marriage is punishable by up to one year in prison, while cohabitation carries a six-month sentence. However, adultery cases can only proceed following a complaint by a spouse, parents or children - a safeguard the government says prevents arbitrary enforcement, including against tourists.
+  Gerçek (GT) : ('Crime_and_punishment', 'Policy_prescription_and_evaluation', 'Political')
+  Tahmin      : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 21 [EN - EN_TRAIL_21.txt]: Rights groups remain skeptical. Human Rights Watch warned the morality-based provisions could lead to invasions of privacy and selective enforcement.
+  Gerçek (GT) : ('Morality', 'Public_opinion')
+  Tahmin      : ('Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 22 [EN - EN_TRAIL_21.txt]: The code also restores a ban on insulting a sitting president or vice president, state institutions and the national ideology. Cases must be reported by the president and carry penalties of up to three years in prison for "attacking the honor or dignity" of state leaders.
+  Gerçek (GT) : ('Crime_and_punishment', 'Political')
+  Tahmin      : ('Crime_and_punishment', 'Political')
+--------------------------------------------------------------------
+Paragraf 23 [EN - EN_TRAIL_21.txt]: Deputy Minister of Law Edward Hiariej said the government has issued strict guidelines distinguishing criticism from criminal insult, but rights advocates argue the provisions threaten freedom of expression.
+  Gerçek (GT) : ('Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Political', 'Public_opinion')
+  Tahmin      : ('Fairness_and_equality', 'Morality', 'Political')
+--------------------------------------------------------------------
+Paragraf 24 [EN - EN_TRAIL_21.txt]: Amnesty International Indonesia executive director Usman Hamid described the KUHP as "a significant blow" to civil liberties.
+  Gerçek (GT) : ('Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Political')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 25 [EN - EN_TRAIL_21.txt]: "This overreaching criminal code will entrench obstacles to freedom of speech while criminalizing legitimate and peaceful dissent," Hamid said, warning it could open the door to abuse of power.
+  Gerçek (GT) : ('Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence', 'Political')
+--------------------------------------------------------------------
+Paragraf 26 [EN - EN_TRAIL_21.txt]: The new code also expands an existing blasphemy law, maintaining prison sentences of up to five years for deviations from the core teachings of Indonesia's six officially recognized religions. It preserves penalties of up to 10 years for associating with Marxist-Leninist organizations and four years for spreading communist ideology.
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 27 [EN - EN_TRAIL_21.txt]: Mixed reactions
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 28 [EN - EN_TRAIL_21.txt]: Some advocates welcomed lawmakers' decision to drop a proposed article that would have criminalized gay sex, following opposition from civil society groups. The move was hailed as a rare positive outcome for Indonesia's LGBTQ community.
+  Gerçek (GT) : ('Fairness_and_equality', 'Morality', 'Policy_prescription_and_evaluation', 'Public_opinion')
+  Tahmin      : ('Fairness_and_equality', 'Policy_prescription_and_evaluation', 'Political', 'Public_opinion')
+--------------------------------------------------------------------
+Paragraf 29 [EN - EN_TRAIL_21.txt]: The revised code retains the death penalty, despite calls from rights groups to abolish capital punishment. However, it introduces a 10-year probationary period, after which death sentences may be commuted to life imprisonment or 20 years if the convict demonstrates good behavior.
+  Gerçek (GT) : ('Crime_and_punishment', 'Morality')
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 30 [EN - EN_TRAIL_21.txt]: It also maintains a ban on abortion while formalizing existing exceptions for life-threatening medical conditions and pregnancies resulting from rape, provided the fetus is less than 12 weeks old.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Morality')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 31 [EN - EN_TRAIL_21.txt]: A shift in sentencing philosophy
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 32 [EN - EN_TRAIL_21.txt]: Legal experts say the KUHP reflects a fundamental change in how punishment is applied. Hiariej noted that public opinion still often favors harsh penalties, a mindset he described as rooted in outdated notions of retribution.
+  Gerçek (GT) : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence', 'Public_opinion')
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 33 [EN - EN_TRAIL_21.txt]: "This is a legacy of the law of retaliation," he said, contrasting it with modern systems that emphasize harm repair and reintegration.
+  Gerçek (GT) : ('Crime_and_punishment', 'Morality')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence',)
+--------------------------------------------------------------------
+Paragraf 34 [EN - EN_TRAIL_21.txt]: The Institute for Criminal Justice Reform said the code expands non-custodial sentences, including community service and supervision, and gives judges greater discretion to tailor penalties.
+  Gerçek (GT) : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 35 [EN - EN_TRAIL_21.txt]: ICJR executive director Erasmus Napitupulu said these measures could help ease prison overcrowding and better serve victims.
+  Gerçek (GT) : ('Crime_and_punishment', 'Quality_of_life')
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 36 [EN - EN_TRAIL_21.txt]: He also praised the probationary mechanism for death row inmates as "an initial step toward eventually abolishing the death penalty in Indonesia."
+  Gerçek (GT) : ('Crime_and_punishment', 'Morality')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence',)
+--------------------------------------------------------------------
+Paragraf 37 [EN - EN_TRAIL_21.txt]: "This is a good mechanism and meaningful progress for criminal justice reform," Napitupulu said.
+  Gerçek (GT) : ('Crime_and_punishment', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 38 [EN - EN_TRAIL_31.txt]: Chat Control 1.0 passed the European Parliament - through the back door
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Morality', 'Political', 'Security_and_defense')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 39 [EN - EN_TRAIL_31.txt]: A loophole in parliamentary procedure allowed MEPs to extend mass scanning of private communications until 2026 without a direct vote on the substance of the law.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Political', 'Security_and_defense')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 40 [EN - EN_TRAIL_31.txt]: Chat Control 1.0 - a temporary derogation from ePrivacy rules designed to detect online child sexual abuse - was adopted by the European Parliament on Thursday.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Morality', 'Policy_prescription_and_evaluation', 'Security_and_defense')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Political', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 41 [EN - EN_TRAIL_31.txt]: The regulation will remain in effect until 3 April 2028, providing a substantial buffer while lawmakers negotiate an agreement on the updated framework, Chat Control 2.0.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Political')
+--------------------------------------------------------------------
+Paragraf 42 [EN - EN_TRAIL_31.txt]: How the file resurfaced
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 43 [EN - EN_TRAIL_31.txt]: In March, MEPs rejected extending Chat Control 1.0 after subsequent talks failed.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation', 'Political')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 44 [EN - EN_TRAIL_31.txt]: In late June, the European Parliament President Roberta Metsola reopened the file, sending it to the Council, warning that the expired rules left a dangerous gap in online child protection.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation', 'Political', 'Security_and_defense')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Political')
+--------------------------------------------------------------------
+Paragraf 45 [EN - EN_TRAIL_31.txt]: The Council then sent the file back to Parliament at the beginning of the vacation season, where it was difficult to secure the necessary majority to dismiss it again.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation', 'Political')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Political')
+--------------------------------------------------------------------
+Paragraf 46 [EN - EN_TRAIL_31.txt]: What happened at the Parliament
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 47 [EN - EN_TRAIL_31.txt]: At the EP, a simple majority initially supported rejecting the position with 314 MEPs voting in favor, 276 against, and 17 abstentions.
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 48 [EN - EN_TRAIL_31.txt]: As there was no absolute majority (currently equal to 360 MEPs) to reject the amended EP position (276 MEPs voted in favor, 286 against, 30 abstentions), the second reading was closed, and the amended package has now been sent to the Council for approval within 3 months.
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 49 [EN - EN_TRAIL_31.txt]: The amended EP position adopts a positive, yet rather cosmetic amendment proposed by the liberal RENEW group that would "exclude communications to which end-to-end encryption is, has been, or will be applied" from the scope of the law.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation', 'Political', 'Security_and_defense')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 50 [EN - EN_TRAIL_31.txt]: While some MEPs have called this "a glimmer of hope," and it was likely one of the contributing factors why the whole text was not rejected in the second hearing, it is not clear how extensive the list of such communication channels could be.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation', 'Political')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 51 [EN - EN_TRAIL_31.txt]: Since this amendment may run counter to the very idea of mass scanning of private communications, the Council is likely to reject these amendments.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Political')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence',)
+--------------------------------------------------------------------
+Paragraf 52 [EN - EN_TRAIL_31.txt]: The previous Council positions on Chat Control 2.0 have also included minor statements about protecting privacy and end-to-end encryption, but no technical debate about how aligning the goals of Chat Control and end-to-end encryption is possible in practice.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation', 'Security_and_defense')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 53 [EN - EN_TRAIL_31.txt]: While social media is buzzing with criticism of both proposals, the conversation at the member state level about the files is scarce.
+  Gerçek (GT) : ('Political', 'Public_opinion')
+  Tahmin      : ('Policy_prescription_and_evaluation', 'Political')
+--------------------------------------------------------------------
+Paragraf 54 [EN - EN_TRAIL_31.txt]: At the member state level, the files for both Chat Control proposals are normally led by representatives from the Ministries of the Interior.
+  Gerçek (GT) : ('Political', 'Security_and_defense')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Political')
+--------------------------------------------------------------------
+Paragraf 55 [EN - EN_TRAIL_31.txt]: Currently, only a small number of countries are engaged in an active debate on the matter, evaluating the proposal not only from a law enforcement perspective but also through the lens of data protection, private communication and cybersecurity.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation', 'Security_and_defense')
+  Tahmin      : ('Political', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 56 [EN - EN_TRAIL_31.txt]: Big-tent opposition
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 57 [EN - EN_TRAIL_31.txt]: Both proposals for the mass scanning of European private communications have ignited widespread opposition, spanning left-wing, liberal and right-wing politicians, privacy advocates such as former MEP Patrick Breyer, cybersecurity specialists and even human rights advocates with extensive experience in freedom of expression and information issues outside the EU.
+  Gerçek (GT) : ('Fairness_and_equality', 'Political', 'Public_opinion')
+  Tahmin      : ('Policy_prescription_and_evaluation', 'Public_opinion', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 58 [EN - EN_TRAIL_31.txt]: The recently re-elected ALDE Party President and German MEP, Svenja Hahn, was openly critical of the parliamentary vote in her comment for EUTechLoop:
+  Gerçek (GT) : ('Political', 'Public_opinion')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 59 [EN - EN_TRAIL_31.txt]: "It's a disgrace that the Chat Control instrument has passed in the European Parliament. It opens the door for mass surveillance of all private communication of our European citizens instead of the targeted fight against child sexual abuse as proposed by the Parliament."
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Political', 'Security_and_defense')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Political', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 60 [EN - EN_TRAIL_31.txt]: "The surveillance of private chats pushed by EU-states is a threat for our freedom and democracy. We need to continue fighting against Chat Control."
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Political', 'Security_and_defense')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Political', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 61 [EN - EN_TRAIL_31.txt]: The President of the Open Dialogue Foundation, Lyudmyla Kozlovska commented for EUTechLoop that the vote on Chat Control 1.0 should be viewed in a broader context of erosion of privacy in the EU:
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Political')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Political', 'Public_opinion', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 62 [EN - EN_TRAIL_31.txt]: "That vote should trouble anyone who cares about how democracy in the EU works, not just about privacy. It's the same approach to normalising the erosion of privacy that we've seen before - first with financial privacy, then travellers' data, now our communications: a sweeping power justified by an urgent-sounding purpose, then quietly normalised."
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence',)
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Political', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 63 [EN - EN_TRAIL_31.txt]: "And the result? Financial, security and cybersecurity laws are now heavily weaponised by adversaries of the EU against its own citizens and entities, for transnational repression."
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Security_and_defense')
+  Tahmin      : ('Political', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 64 [EN - EN_TRAIL_31.txt]: "The real fight for encryption and the privacy of communication is in September, over Chat Control 2.0. Between now and then, the resistance has to be strong enough that no procedural trick can carry it."
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Public_opinion')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 65 [EN - EN_TRAIL_41.txt]: An extra 229,000 deaths: Is that the cost of US-UK drugs deal?
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 66 [EN - EN_TRAIL_41.txt]: Research finds that pharmaceutical trade deal requiring UK to buy more medicines from US takes away money from other parts of NHS, with deadly effects.
+  Gerçek (GT) : ('Economic', 'Health_and_safety')
+  Tahmin      : ('Economic', 'External_regulation_and_reputation', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 67 [EN - EN_TRAIL_41.txt]: Research published in the British Medical Journal (BMJ) has found that a United Kingdom-United States pharmaceutical deal could cause 229,000 excess deaths as a result of the diversion of billions of pounds away from Britain's National Health Service (NHS).
+  Gerçek (GT) : ('Economic', 'Health_and_safety')
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 68 [EN - EN_TRAIL_41.txt]: In December, the UK and US signed a pharmaceutical trade deal, under which the US government agreed not to impose tariffs on UK pharmaceutical and medical technology exports for the next three years.
+  Gerçek (GT) : ('External_regulation_and_reputation', 'Health_and_safety', 'Policy_prescription_and_evaluation', 'Political')
+  Tahmin      : ('Economic', 'Political')
+--------------------------------------------------------------------
+Paragraf 69 [EN - EN_TRAIL_41.txt]: In return, the British government committed to increasing NHS spending on new US medicines from 0.3 percent in 2026 to at least 0.6 percent of its gross domestic product (GDP) by 2036. This means that medicine spending overall should increase from 10 percent to 12 percent of the NHS budget.
+  Gerçek (GT) : ('Economic', 'Health_and_safety', 'Political')
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 70 [EN - EN_TRAIL_41.txt]: UK politicians defended the deal with Science Minister Patrick Vallance saying in April that the arrangement gives patients across the NHS access to "life-changing new medicines that they previously would have been denied".
+  Gerçek (GT) : ('Health_and_safety', 'Political', 'Quality_of_life')
+  Tahmin      : ('Health_and_safety', 'Political')
+--------------------------------------------------------------------
+Paragraf 71 [EN - EN_TRAIL_41.txt]: "Not only this, but as the first country in the world to benefit from a zero percent tariff on pharmaceuticals to the US, Britain's life sciences sector will be further boosted," Vallance argued.
+  Gerçek (GT) : ('Economic', 'External_regulation_and_reputation', 'Health_and_safety')
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 72 [EN - EN_TRAIL_41.txt]: But the research published in the BMJ found that the commitment to spend so much more on new branded medicines over the next decade without any increase in NHS funding will "create substantial opportunity costs elsewhere, having a direct effect on population health".
+  Gerçek (GT) : ('Economic', 'Health_and_safety')
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 73 [EN - EN_TRAIL_41.txt]: Samuel Cross, a professor in the department of pharmacology and therapeutics at the University of Liverpool, who coauthored the report, said the agreement "benefits pharmaceutical companies and comes at a cost of NHS patients".
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 74 [EN - EN_TRAIL_41.txt]: "There's really no way to sugar-coat that. The numbers speak for themselves," Cross told Al Jazeera.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 75 [EN - EN_TRAIL_41.txt]: Tim Bierley, campaigner at the UK action group Global Justice Now, said: "This latest research adds to the overwhelming evidence that the Trump medicines deal risks taking a wrecking ball to our health and our economy.
+  Gerçek (GT) : ('Economic', 'Health_and_safety', 'Political')
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 76 [EN - EN_TRAIL_41.txt]: "Billions that could be spent on recruiting more NHS staff, cutting GP waiting times, or improving our hospital care are set to be siphoned off by corporate giants in the pharma industry."
+  Gerçek (GT) : ('Economic', 'Health_and_safety')
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 77 [EN - EN_TRAIL_41.txt]: Here's what we know about the report, and what it means for health in the UK:
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 78 [EN - EN_TRAIL_41.txt]: What is in the US-UK deal?
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 79 [EN - EN_TRAIL_41.txt]: The agreement signed on December 1 was hailed as a landmark deal between British Prime Minister Keir Starmer and US President Donald Trump on pharmaceutical trade and pricing.
+  Gerçek (GT) : ('Economic', 'Political')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 80 [EN - EN_TRAIL_41.txt]: The US agreed not to impose tariffs on UK pharmaceutical and medical exports for the following three years - until January 19, 2029.
+  Gerçek (GT) : ('Economic', 'Political')
+  Tahmin      : ('External_regulation_and_reputation', 'Health_and_safety', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 81 [EN - EN_TRAIL_41.txt]: According to a policy paper published by the British government, the preliminary understanding of the agreement recognised that the US and UK shared a "mutual interest in developing a global medicines system that supports development and commercialisation of new innovations".
+  Gerçek (GT) : ('Health_and_safety', 'Political')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 82 [EN - EN_TRAIL_41.txt]: What has the research found?
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 83 [EN - EN_TRAIL_41.txt]: In February, Vallance disclosed that funding for the increased spending on medicines would come from the Department of Health and Social Care, which funds the NHS in England, rather than the Treasury.
+  Gerçek (GT) : ('Health_and_safety', 'Political')
+  Tahmin      : ('Economic', 'Health_and_safety', 'Political')
+--------------------------------------------------------------------
+Paragraf 84 [EN - EN_TRAIL_41.txt]: The study in the BMJ forecast that if spending targets are met and the economy grows as forecast by the Office for Budget Responsibility, the NHS would need to spend an extra 1.3 billion pounds ($1.73bn) a year by 2028 - about 25 million pounds ($33.4m) a week. By 2036, this would rise to an extra 8.8 billion pounds ($11.74bn) a year - about 170 million pounds ($227m) a week. Over the course of the agreement, that would add up to about 44.7 billion pounds ($59.7bn) by the end of 2036.
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic', 'Health_and_safety', 'Political')
+--------------------------------------------------------------------
+Paragraf 85 [EN - EN_TRAIL_41.txt]: "Costs are even higher if the impact on publicly funded adult social care is also considered - modelling of English local authority data indicates that every 1bn pounds the NHS must find to fund this deal will increase the costs of adult social care by 118m pounds because of increases in morbidity and mortality," the report found.
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 86 [EN - EN_TRAIL_41.txt]: Ultimately, the study predicted, excess deaths are likely as a result.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 87 [EN - EN_TRAIL_41.txt]: "Even if we restrict attention to the direct effect of reductions in available NHS expenditure, by 2036 this deal is likely to result in roughly 229,000 excess deaths - more than during the COVID-19 pandemic between March 2020 and June 2022 (137,000). If the indirect effect on adult social care is also included, the increase in excess deaths is even greater (291,000)," the report stated.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 88 [EN - EN_TRAIL_41.txt]: The report added that the findings are "unsurprising" given the existing pressures on the NHS and the "large burden of unmet need in highly cost-effective areas of care".
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 89 [EN - EN_TRAIL_41.txt]: It also referred to shortfalls in NHS funding and pharmaceutical pricing as "opportunity costs".
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 90 [EN - EN_TRAIL_41.txt]: Cross said that in health economics, opportunity costs are the "key to all of this".
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 91 [EN - EN_TRAIL_41.txt]: "In the NHS, we have a finite budget - we're not made of money - and if you take money away to pay for, in this case, more medicines, then that comes at an opportunity cost of the places that the money has been diverted away from," he explained.
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 92 [EN - EN_TRAIL_41.txt]: Which health sectors will be worst affected?
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 93 [EN - EN_TRAIL_41.txt]: The research predicted that the greatest number of deaths would occur in cardiovascular, respiratory, gastrointestinal and cancer patients.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 94 [EN - EN_TRAIL_41.txt]: It added that there will also be broader harm caused to quality of life for patients in those sectors as well as "neurological, endocrine, musculoskeletal, and mental health problems".
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 95 [EN - EN_TRAIL_41.txt]: "Despite this evidence and reassurances that 'frontline services' will be protected, the NHS will need to fund this deal from allocations made six months before the deal was agreed. The evidence suggests that if additional public expenditure was available, it could be more effectively deployed within the NHS itself," it added.
+  Gerçek (GT) : ('Capacity_and_resources', 'Economic')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 96 [EN - EN_TRAIL_41.txt]: The report also called the government's claims that the US-UK agreement would encourage pharmaceutical innovation in the country "uncertain".
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 97 [EN - EN_TRAIL_41.txt]: "Pharmaceutical research and development operate within a global market, of which the UK represents a relatively small share. As such, there is limited evidence that UK domestic pricing materially influences global investment decisions," the report stated.
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 98 [EN - EN_TRAIL_41.txt]: "Even so, evidence suggests in most cases the UK is already paying more than 100 percent of the long-term value of new medicines; incentivising production of new medicines under this deal will do long-term harm to the public health objective of the NHS," it added.
+  Gerçek (GT) : ('Economic', 'Health_and_safety')
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 99 [EN - EN_TRAIL_41.txt]: Cross added that because money has in effect been diverted away from the NHS, there is no way for the government to offset the impact on the service.
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 100 [EN - EN_TRAIL_41.txt]: "If the funds are used to pay for new medicines, we will lose positive health outcomes elsewhere, and that is as simple as that," he said.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Economic', 'Health_and_safety')
+--------------------------------------------------------------------
+Paragraf 101 [EN - EN_TRAIL_41.txt]: He called for the government to release an impact assessment to trigger a public discussion about how good the US-UK deal really is for Britain.
+  Gerçek (GT) : ('External_regulation_and_reputation', 'Political', 'Public_opinion')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 102 [EN - EN_TRAIL_41.txt]: Bierley added: "Scandalously, this backroom deal was not subject to any scrutiny in Parliament before being rushed through - and the government refuses to say what impact it will have on the NHS. The next prime minister must change direction, stand up for our NHS, and unpick the mess left by their predecessors."
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 103 [EN - EN_TRAIL_51.txt]: Cabinet moves to make psychological abuse a crime for first time
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 104 [EN - EN_TRAIL_51.txt]: The Dutch cabinet wants to make coercive control and psychological abuse standalone crimes. The intention is to let police and prosecutors intervene in domestic violence before it turns deadly.
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 105 [EN - EN_TRAIL_51.txt]: Justice minister David van Weel proposed the bill on Monday. It would put coercive control, defined as a sustained pattern of humiliating, frightening or isolating a partner in order to dominate them, into the criminal code for the first time.
+  Gerçek (GT) : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 106 [EN - EN_TRAIL_51.txt]: The code would explicitly recognise that abuse can be psychological as well as physical.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Security_and_defense')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 107 [EN - EN_TRAIL_51.txt]: Britain and Ireland criminalised coercive control in 2015 and 2019. Campaigners and researchers treat it as a frequent precursor to femicide, the killing of a woman because of her gender, which claims around 43 lives a year in the Netherlands - roughly one every eight days.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 108 [EN - EN_TRAIL_51.txt]: "Psychological violence has serious consequences for victims, but at the moment is not always a crime," Van Weel said in a statement. "That means police and the justice system can do too little, even in situations that are serious or escalating."
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 109 [EN - EN_TRAIL_51.txt]: Manslaughter to match murder
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 110 [EN - EN_TRAIL_51.txt]: The bill would also let judges impose a murder sentence - life or 30 years - for a manslaughter that follows a pattern of domestic abuse or coercive control, closing a gap in cases where premeditation cannot be proven.
+  Gerçek (GT) : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 111 [EN - EN_TRAIL_51.txt]: It would further allow prosecutors to pursue stalking and coercive control without a victim's formal complaint, and make threatening to share someone's sexual images, known as sextortion, an offence in its own right.
+  Gerçek (GT) : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 112 [EN - EN_TRAIL_51.txt]: The proposal follows years of pressure over the state's handling of femicide, from a 1,000-strong march in Rotterdam last summer to prosecutors' warnings that controlling behaviour and strangulation are red flags missed in the run-up to a killing. The consultation runs for 10 weeks.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence', 'Public_opinion')
+--------------------------------------------------------------------
+Paragraf 113 [EN - EN_TRAIL_51.txt]: If you have experienced or are experiencing domestic or sexual violence, Veilig Thuis (Safe at Home) offers confidential advice 24 hours a day on 0800 2000 or at veiligthuis.nl. In an emergency, call 112.
+  Gerçek (GT) : ('Health_and_safety', 'Legality_Constitutionality_and_jurisprudence', 'Security_and_defense')
+  Tahmin      : ('Health_and_safety', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 114 [BG - BG_TRAIL_11.txt]: Създателят на World Wide Web предупреди за последиците от изкуствения интелект
+  Gerçek (GT) : ('Security_and_defense',)
+  Tahmin      : ('Security_and_defense',)
+--------------------------------------------------------------------
+Paragraf 115 [BG - BG_TRAIL_11.txt]: Тим Бърнърс-Лий, създателят на World Wide Web, предупреди, че изкуственият интелект може да се превърне в „господар на вселената“, тъй като ще взема решения на високо ниво в компаниите. Всичко това пък може да има плашещи последствия, коментира по време на Global Finance Summit експертът, цитиран от CNBC.
+  Gerçek (GT) : ('Security_and_defense',)
+  Tahmin      : ('Economic', 'Quality_of_life')
+--------------------------------------------------------------------
+Paragraf 116 [BG - BG_TRAIL_11.txt]: Даването на власт на изкуствения интелект във вземането на решения ще има огромни последици за икономическите системи и обществените норми, обясни още Бърнърс–Лий.
+  Gerçek (GT) : ('Economic', 'Quality_of_life')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 117 [BG - BG_TRAIL_11.txt]: По думите му особено ключов ще бъде моментът, в който изкуственият интелект ще може да взема решения, като например кой да получава ипотека или коя компания да бъде придобита.
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 118 [BG - BG_TRAIL_11.txt]: Той обясни, че може да се стигне до момент, в който изкуственият интелект ще може да създава собствени компании и холдинги, като ще генерира нови версии на себе си, за да ги ръководи
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Security_and_defense',)
+--------------------------------------------------------------------
+Paragraf 119 [BG - BG_TRAIL_21.txt]: Лихвари склонявали длъжници да гласуват за определена партия
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 120 [BG - BG_TRAIL_21.txt]: Полицията разследва два нови случая с търговия на вот в Бургаско, научи "По света и у нас".
+  Gerçek (GT) : ('Crime_and_punishment', 'Political')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 121 [BG - BG_TRAIL_21.txt]: Работата по първия случай е започнала след получен сигнал в МВР, че мъж и жена, извършващи лихварска дейност, са склонявали длъжниците си да гласуват за определена политическа партия.
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Crime_and_punishment', 'Political')
+--------------------------------------------------------------------
+Paragraf 122 [BG - BG_TRAIL_21.txt]: Според наши източници уговорката била името на партията да бъде съобщено на по-късен етап. При претърсвания са намерени тетрадка с изписани имена и цифри срещу тях, отделно и два листа с имена или прякори, както и суми.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 123 [BG - BG_TRAIL_21.txt]: Идентичен е вторият случай - получена информация, че мъж и жена, отново лихвари, склонявали длъжниците си да гласуват за определена партия. Намерен е тефтер с имена и цифри срещу тях. Според наши източници мъжът е в 10 дни в чужбина, защото разбрал, че е пусната жалба срещу него за лихварство. Провеждат се разпити на длъжниците
+  Gerçek (GT) : ('Crime_and_punishment', 'Political')
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 124 [BG - BG_TRAIL_31.txt]: Протест в подкрепа на битите спешни медици от Петрич
+  Gerçek (GT) : ('Health_and_safety', 'Public_opinion')
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 125 [BG - BG_TRAIL_31.txt]: Протест в подкрепа на спешните медици от град Петрич, към които млад мъж прояви безпричинна агресия. Служители в спешните центрове в Югозапада, заедно с представители на национален синдикат "Защита" се събраха днес пред филиала за спешна медицинска помощ в Петрич. От синдиката настояват за законови промени, които да гарантират сигурността на медицинските лица, докато са на работа. Ако не бъдат взети мерки, се заканиха, че протести ще има и в София.
+  Gerçek (GT) : ('Health_and_safety', 'Policy_prescription_and_evaluation', 'Public_opinion')
+  Tahmin      : ('Health_and_safety', 'Policy_prescription_and_evaluation', 'Public_opinion')
+--------------------------------------------------------------------
+Paragraf 126 [BG - BG_TRAIL_31.txt]: Нападателят на медици в Петрич е излязъл от затвора преди няколко месеца  Двама от служителите на филиала на спешна помощ в Петрич бяха удряни и обиждани без причина от пациент, на които оказвали спешна помощ. Днес техни колеги се събраха, за да ги подкрепят и да искат мерки срещу насилието над медици.
+  Gerçek (GT) : ('Health_and_safety', 'Public_opinion')
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 127 [BG - BG_TRAIL_31.txt]: "Разбрахме, че има агресия, спрямо колегите на адрес и да ги подкрепим, защото това вече се случва по-често от пациентите има по-често агресия към медицинския персонал".
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 128 [BG - BG_TRAIL_31.txt]: "Не е нормално да ходиш на адрес и да те бият, при положение, че отиваш да помагаш на хората и да ти се отплащат с бой", коментира Васил Запрев - шофьор и парамедик във филиала за спешна помощ в Сандански.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 129 [BG - BG_TRAIL_31.txt]: "Положението става нетърпимо, след като няма чуваемост, трябва да накараме управляващите да разберат, че действително има проблем и трябва да намерим решение", категоричен е Красимир Митов - председател на Национален синдикат "Защита".
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 130 [BG - BG_TRAIL_31.txt]: От национален синдикат "Защита" настояват за законови промени, които да осигурят безопасността на медиците.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation',)
+  Tahmin      : ('Public_opinion',)
+--------------------------------------------------------------------
+Paragraf 131 [BG - BG_TRAIL_31.txt]: "Да се гарантира недосегаемост до работещите в здравеопазването, което е примерно с полицията, който посегне на лекар, сестра, фелдшер, шофьор да бъде осъден по бързата процедура, да плати една голяма глоба, за да има респект", заяви Красимир Митов.
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 132 [BG - BG_TRAIL_31.txt]: Ако исканията им не бъдат чути, от синдиката се заканиха, че заедно със служители от всички спешни центрове ще излязат на национален протест в София
+  Gerçek (GT) : ('Public_opinion',)
+  Tahmin      : ('Policy_prescription_and_evaluation', 'Public_opinion')
+--------------------------------------------------------------------
+Paragraf 133 [BG - BG_TRAIL_41.txt]: Прокуратурата обвини Георги Енев за измама с кремации
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 134 [BG - BG_TRAIL_41.txt]: След 11-месечно разследване е внесен обвинителен акт срещу Георги Енев за измама, свързана с кремация, заяви Невена Заркова, административен ръководител на Софийска районна прокуратура
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 135 [BG - BG_TRAIL_41.txt]: “Майката на обвиняемия Георги Енев е собственик на погребална агенция в гр. Банкя, но реално дейността в нея се осъществява от сина ѝ - Георги Енев. Агенцията е била прехвърлена на трето лице - една жена, но дейността отново продължила да се извършва от обвиняемия”, каза Невена Заркова.
+  Gerçek (GT) : ()
+  Tahmin      : ('Crime_and_punishment', 'Political')
+--------------------------------------------------------------------
+Paragraf 136 [BG - BG_TRAIL_41.txt]: Откриха още незаконно погребани тела край Клисура
+  Gerçek (GT) : ()
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 137 [BG - BG_TRAIL_41.txt]: Георги Енев бил известен на местните под името “гробарят”. В периода от 8 януари 2020 г. до 13 май 2022 г. е заблудил 20 близки, че ще кремира техните роднини, 28230 лв. е общата сума, с която ги ощетил. Той не извършва уговорената кремация, като вместо това погребвал труповете в нерегламентирано гробище в с. Клисура.
+  Gerçek (GT) : ('Crime_and_punishment', 'Morality')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 138 [BG - BG_TRAIL_41.txt]: Към момента са открити 12 от общо 20-та трупа, 8 не са намерени.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 139 [BG - BG_TRAIL_41.txt]: “В повечето от случаите обвиняемият предоставил на близките на пострадалите хора урни, в които следвало да се намира прахът на починалите. Енев изрично заявявал да не се отварят урните. До труповете се стига след показанията на един свидетел по делото и разпит на няколко свидетели, присъствали на едно от погребенията. Установили са наличието на човешки останки, намиращи се в близост до мястото на ритуала. Разследването е приключило, наблюдаващият прокурор днес внася обвинителен акт за измама. Установено е лицето, което е помагал на Енев с изкопаването на местата. По случая е образувано досъдебно производство. В хода на разследването са направени множество действия - разпит на свидетели, направени са десетки експертизи и следствен експеримент”, подчерта още Заркова
+  Gerçek (GT) : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 140 [BG - BG_TRAIL_51.txt]: България се превръща в лудница: Психично болни масово тормозят съседи и близките си, никой не ги лекува
+  Gerçek (GT) : ('Health_and_safety', 'Security_and_defense')
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 141 [BG - BG_TRAIL_51.txt]: Впоследните години в България се оформя тревожен модел – психичноболни хора, оставени без контрол и лечение, превръщат живота на десетки семейства в кошмар без изход. Последният случай е от тази седмица. Мъж напада жени и момичета в столичния район „Оборище“, показа проверка на „Телеграф“.
+  Gerçek (GT) : ('Health_and_safety', 'Security_and_defense')
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 142 [BG - BG_TRAIL_51.txt]: Оказа се, че агресивният тип гастролира от Търговище и от няколко години живее скитнически живот в София. Той е на 42 години, няма регистрация в лудница, а на МВР е известен единствено с глоба за паркиране далеч в годините назад. След като стотици изплашени хора се оплакаха в социалните мрежи, от СДВР се активираха и бързо заловиха психопата. Той обаче е прекарал едва 24 часа зад решетките, след което е пуснат, научи „Телеграф“.
+  Gerçek (GT) : ('Crime_and_punishment', 'Health_and_safety')
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 143 [BG - BG_TRAIL_51.txt]: Мъжът, който обикаля облечен с масленозелено яке с нахлупена качулка, която е винаги на главата му, син панталон и зелени войнишки чорапи, не е особено висок. Така го описват жители на квартал „Подуяне“, които са си имали вземане-даване със злосторника. Той се беше активирал и през ноември, когато отново целият квартал пропищя от него. След това хората казват, че бил зачезнал неизвестно къде, но отскоро пак се е появил. От Пето РУ на СДВР потвърдиха, че при тях са подадени няколко сигнала за подобни нападения. Оказа се, че институциите не могат да го озаптят. „Няма ли мъже да се хванат и да му хвърлят един бой и да се приключи“, питат се жени в социалните мрежи. Очевидно мъжете в днешно време не са като някогашните, допълват други в коментарите си. В софийското село Бухово ситуацията стига до крайност. Години наред мъж с диагноза шизофрения тормози съседите си – заплахи, нападения, вандализъм. Миналата година е кулминацията на случая - подпалва възрастна жена, която по-късно умира от изгарянията. Въпреки десетките сигнали и задържания лудият е пуснат заради невменяемост. „Живеем в постоянен страх“, признават съседи. Във врачанското село Синьо бърдо положението не е по-различно. Мъж с психични отклонения години наред влиза в домовете на хората, краде и плаши възрастни жители. Местните твърдят, че почти няма къща, която да не е станала жертва. Временното лечение не решава нищо – той се връща и започва отново. В Перник цял вход живее на ръба от години. Психичноболен съсед крещи, хвърля предмети и блъска по нощите. Хората се страхуват, че може да подпали блока или да причини бедствие. Периодично го затварят, после го пускат и хората в блока нямат мира от него, признават те. „Колко още сигнали, колко още „малки“ инциденти и колко още трагедии са нужни, за да се промени системата и ненормалните да бъдат затворени, а не да са сред нормалните?“, този въпрос си задават мнозина, но отговорът така и не идва.
+  Gerçek (GT) : ('Capacity_and_resources', 'Crime_and_punishment', 'Health_and_safety', 'Quality_of_life')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 144 [PT - PT_TRAIL_11.txt]: Adeptos de cinco países qualificados para o Mundial enfrentam cauções até 13 mil euros
+  Gerçek (GT) : ()
+  Tahmin      : ('Economic', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 145 [PT - PT_TRAIL_11.txt]: Uma nova política de vistos dos Estados Unidos obriga cidadãos de cinco países africanos qualificados para o Mundial de 2026 a pagar uma caução até 13 mil euros para entrar no país. A medida, aliada às dificuldades já existentes na obtenção de vistos, mesmo para quem tem bilhetes, poderá limitar a presença de adeptos e levanta dúvidas sobre a acessibilidade da competição.
+  Gerçek (GT) : ('Economic', 'Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Economic', 'External_regulation_and_reputation', 'Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 146 [PT - PT_TRAIL_11.txt]: A nova política de vistos dos Estados Unidos pode tornar proibitiva a presença de adeptos de cinco seleções africanas no Mundial 2026. A medida exige que viajantes de 50 países paguem uma caução reembolsável de até 13 mil euros antes de receberem vistos B‑1/B‑2, normalmente utilizados por turistas.
+  Gerçek (GT) : ('Economic', 'Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Economic', 'Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 147 [PT - PT_TRAIL_11.txt]: A medida integra o programa “Visa Bond Pilot Program” e aplica-se a cidadãos de vários países, incluindo Argélia, Cabo Verde, Costa do Marfim, Senegal e Tunísia, todos com presença assegurada na fase final do Campeonato do Mundo. O valor exigido funciona como garantia de saída do território norte-americano dentro do prazo legal, sendo reembolsado posteriormente. Ainda assim, o montante representa um obstáculo significativo, tendo em conta o rendimento médio nos países abrangidos.
+  Gerçek (GT) : ('Economic', 'External_regulation_and_reputation', 'Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation', 'Quality_of_life')
+  Tahmin      : ('Economic', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 148 [PT - PT_TRAIL_11.txt]: Para além da exigência financeira, multiplicam-se também os relatos de dificuldades no acesso a vistos, mesmo entre adeptos que já adquiriram bilhetes para jogos do Mundial. A elevada procura, os tempos de espera prolongados e a incerteza nos processos consulares têm levantado preocupações quanto à capacidade de muitos fãs conseguirem viajar atempadamente.
+  Gerçek (GT) : ('Capacity_and_resources', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Economic', 'External_regulation_and_reputation', 'Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation', 'Quality_of_life')
+--------------------------------------------------------------------
+Paragraf 149 [PT - PT_TRAIL_11.txt]: Apesar de jogadores e equipas técnicas terem, à partida, o acesso a visto assegurado, não é claro que fiquem isentos da obrigatoriedade de pagamento da caução. Ainda assim, é expectável que venham a beneficiar de um enquadramento específico ou de um regime de exceção.
+  Gerçek (GT) : ('Capacity_and_resources', 'Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Economic', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 150 [PT - PT_TRAIL_11.txt]: Num contexto já marcado por constrangimentos no acesso a vistos, a imposição desta caução agrava as barreiras à mobilidade internacional e levanta questões sobre a acessibilidade de uma competição que se quer global. Entre exigências financeiras elevadas e processos consulares morosos, cresce o risco de afastar dos estádios milhares de adeptos, colocando em causa a representatividade do Mundial.
+  Gerçek (GT) : ('Economic', 'External_regulation_and_reputation', 'Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation', 'Quality_of_life')
+  Tahmin      : ('Economic', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 151 [PT - PT_TRAIL_21.txt]: Mutilação genital feminina atinge máximo da última década em Portugal
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 152 [PT - PT_TRAIL_21.txt]: Direção-Geral da Saúde registou 292 casos em 2025. Sete em cada dez vítimas foram mutiladas antes dos nove anos de idade.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 153 [PT - PT_TRAIL_21.txt]: O número de registos de mutilação genital feminina (MGF) em Portugal aumentou 15% em 2025, atingindo 292 casos, o valor mais elevado da última década, segundo os mais recentes dados divulgados pela Direção-Geral da Saúde (DGS).
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 154 [PT - PT_TRAIL_21.txt]: De acordo com o boletim oficial, consultado pelo Jornal de Notícias (JN), os registos passaram de 254, em 2024, para 292, em 2025, mantendo uma tendência de crescimento que contrasta com os 60 casos identificados em 2017, o número mais baixo dos últimos dez anos.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 155 [PT - PT_TRAIL_21.txt]: A DGS ressalva, contudo, que este aumento não significa necessariamente uma subida da prática da mutilação genital feminina, explicando que a evolução resulta sobretudo da crescente sensibilização e capacitação dos profissionais de saúde para identificar e registar estas situações.
+  Gerçek (GT) : ('Capacity_and_resources', 'Morality')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 156 [PT - PT_TRAIL_21.txt]: Ainda assim, a autoridade de saúde recorda que a mutilação genital feminina continua a ser reconhecida internacionalmente como uma grave violação dos direitos humanos e uma forma de violência contra as mulheres, proibida pela legislação portuguesa e por diversas convenções internacionais.
+  Gerçek (GT) : ('Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 157 [PT - PT_TRAIL_21.txt]: Segundo os dados divulgados, citados pelo JN, não foi identificado qualquer caso de mutilação realizado em território nacional durante 2025. A maioria das mulheres sinalizadas foi submetida a esta prática antes de chegar a Portugal, sendo grande parte das situações detetada durante o acompanhamento da gravidez, do parto e do puerpério.
+  Gerçek (GT) : ('Cultural_identity', 'Health_and_safety')
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 158 [PT - PT_TRAIL_21.txt]: O boletim revela ainda que 70,7% das vítimas foram mutiladas até aos nove anos de idade, sendo a idade média em que a prática ocorreu de 7,7 anos.
+  Gerçek (GT) : ('Cultural_identity',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 159 [PT - PT_TRAIL_21.txt]: Mais de metade das mulheres identificadas (53,1%) apresentava complicações associadas à mutilação genital feminina, incluindo problemas psicológicos, obstétricos, uro-ginecológicos e de saúde sexual.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 160 [PT - PT_TRAIL_21.txt]: Embora a maioria dos registos continue concentrada na região de Lisboa e Vale do Tejo, a DGS assinala um aumento da identificação de casos nas regiões Norte, Centro e Algarve, refletindo uma maior capacidade dos serviços de saúde para sinalizar e acompanhar estas situações em todo o território nacional.
+  Gerçek (GT) : ('Capacity_and_resources', 'Health_and_safety')
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 161 [PT - PT_TRAIL_31.txt]: CHEGA quer classificar PCC como organização terrorista
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 162 [PT - PT_TRAIL_31.txt]: O CHEGA apresentou um projeto de resolução que recomenda ao Governo português que proponha, junto do Conselho da União Europeia, a inclusão do Primeiro Comando da Capital (PCC) na lista de organizações terroristas da União Europeia.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence',)
+  Tahmin      : ('Crime_and_punishment', 'Policy_prescription_and_evaluation', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 163 [PT - PT_TRAIL_31.txt]: A iniciativa surge depois de os Estados Unidos terem classificado oficialmente o PCC como organização terrorista estrangeira, defendendo o partido que Portugal deve acompanhar esse reconhecimento e liderar uma resposta europeia contra aquela que considera ser uma das maiores organizações criminosas do mundo.
+  Gerçek (GT) : ('Crime_and_punishment', 'External_regulation_and_reputation', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 164 [PT - PT_TRAIL_31.txt]: Na exposição de motivos, o CHEGA descreve o PCC como a maior organização criminosa da América Latina, com presença consolidada no Brasil e uma crescente expansão internacional, incluindo na Europa. O partido refere que a organização está envolvida em atividades como tráfico internacional de droga, branqueamento de capitais, extorsão, homicídios e corrupção.
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ('Crime_and_punishment', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 165 [PT - PT_TRAIL_31.txt]: Segundo o projeto, Portugal não está imune à atuação do grupo. O CHEGA recorda investigações da Polícia Judiciária e notícias sobre alegadas ligações do PCC ao país, incluindo operações em portos, estabelecimentos prisionais e outros setores considerados estratégicos.
+  Gerçek (GT) : ('Crime_and_punishment', 'Policy_prescription_and_evaluation', 'Security_and_defense')
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 166 [PT - PT_TRAIL_31.txt]: O partido liderado por André Ventura sustenta ainda que o reconhecimento do PCC como organização terrorista permitiria às autoridades europeias dispor de instrumentos legais mais robustos para congelar bens, cortar fontes de financiamento e reforçar a cooperação policial e judiciária no combate à organização.
+  Gerçek (GT) : ('Crime_and_punishment', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Crime_and_punishment', 'External_regulation_and_reputation')
+--------------------------------------------------------------------
+Paragraf 167 [PT - PT_TRAIL_31.txt]: Na iniciativa, o CHEGA sublinha que os Estados Unidos oficializaram, em junho deste ano, a designação do PCC como organização terrorista estrangeira, passando o grupo a estar sujeito a um conjunto alargado de sanções e restrições financeiras.
+  Gerçek (GT) : ('Crime_and_punishment', 'External_regulation_and_reputation')
+  Tahmin      : ('Crime_and_punishment', 'External_regulation_and_reputation', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 168 [PT - PT_TRAIL_31.txt]: Para o partido líder da oposição, a União Europeia deve seguir o mesmo caminho, considerando que a dimensão internacional da organização e a sua capacidade de infiltração em vários países justificam uma resposta coordenada ao nível europeu.
+  Gerçek (GT) : ('External_regulation_and_reputation',)
+  Tahmin      : ('External_regulation_and_reputation',)
+--------------------------------------------------------------------
+Paragraf 169 [PT - PT_TRAIL_31.txt]: Além de defender a inclusão do PCC na lista europeia de organizações terroristas, o projeto recomenda ao Governo que reforce a cooperação com autoridades internacionais para desmantelar as redes da organização em Portugal, intensificando a fiscalização da sua atividade em portos, prisões e setores económicos vulneráveis.
+  Gerçek (GT) : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Crime_and_punishment', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 170 [PT - PT_TRAIL_31.txt]: Segundo o CHEGA, o objetivo passa por impedir que Portugal se transforme numa plataforma de apoio às atividades do PCC na Europa e reforçar os mecanismos de combate ao crime organizado transnacional.
+  Gerçek (GT) : ('Security_and_defense',)
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 171 [PT - PT_TRAIL_41.txt]: Greve da função pública com 65% de adesão, diz sindicato
+  Gerçek (GT) : ('Quality_of_life',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 172 [PT - PT_TRAIL_41.txt]: A paralisação, convocada pela Federação Nacional de Sindicatos Independentes da Administração Pública e de Entidades com Fins Públicos (Fesinap), abrange trabalhadores da administração pública e do Serviço Nacional de Saúde. Em causa estão exigências como a valorização salarial e a atualização do subsídio de refeição.
+  Gerçek (GT) : ('Quality_of_life',)
+  Tahmin      : ('Policy_prescription_and_evaluation',)
+--------------------------------------------------------------------
+Paragraf 173 [PT - PT_TRAIL_41.txt]: A greve da função pública desta segunda-feira (23) registou uma “adesão significativa” em vários setores, com especial impacto na saúde e na educação, segundo a Federação Nacional de Sindicatos Independentes da Administração Pública e de Entidades com Fins Públicos (Fesinap), um sinal, para o sindicato, de que há um conjunto de reivindicações que continuam sem resposta por parte do Governo.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation', 'Quality_of_life')
+  Tahmin      : ('Quality_of_life',)
+--------------------------------------------------------------------
+Paragraf 174 [PT - PT_TRAIL_41.txt]: Em declarações ao JPN, Carlos Machado, vice-secretário-geral da federação, explicou que a paralisação abrange não só trabalhadores da administração pública, mas também “os que estão integrados no Serviço Nacional de Saúde, nomeadamente os que trabalham nas unidades hospitalares integradas nas unidades locais de saúde”, afirmou.
+  Gerçek (GT) : ('Capacity_and_resources',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 175 [PT - PT_TRAIL_41.txt]: Entre as principais razões para o protesto estão questões salariais e de reconhecimento do tempo de serviço. O dirigente sindical critica o facto de nem todo o percurso profissional dos trabalhadores estar a ser considerado: “Os serviços só estão a considerar para efeitos deste descongelamento remuneratório os contratos de trabalho por tempo indeterminado, quando nós entendemos que todo o tempo de serviço, independentemente do tipo de contrato, também deve ser considerado”.
+  Gerçek (GT) : ('Economic', 'Fairness_and_equality')
+  Tahmin      : ('Economic', 'Fairness_and_equality', 'Legality_Constitutionality_and_jurisprudence')
+--------------------------------------------------------------------
+Paragraf 176 [PT - PT_TRAIL_41.txt]: Outro ponto central prende-se com o aumento do custo de vida e a necessidade de atualização de apoios. “Entendemos que o suplemento remuneratório, ou subsídio de refeição, também deve ser atualizado”, defendeu, apontando para o contexto internacional como fator agravante. “Com esta crise que existe a nível mundial, derivada da Guerra do Irão e também da invasão da Ucrânia, o custo de vida está a aumentar”, sublinha.
+  Gerçek (GT) : ('Economic', 'Quality_of_life')
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 177 [PT - PT_TRAIL_41.txt]: No setor da saúde, a federação denuncia ainda problemas específicos relacionados com as condições de trabalho. “Há uma excessiva carga horária e entendemos que os trabalhadores dos hospitais também devem ter um suplemento de risco”, sublinhou, acrescentando que várias profissões devem ser reconhecidas como de desgaste rápido.
+  Gerçek (GT) : ('Economic', 'Fairness_and_equality')
+  Tahmin      : ('Quality_of_life',)
+--------------------------------------------------------------------
+Paragraf 178 [PT - PT_TRAIL_41.txt]: A relação com o Governo é outro dos focos de crítica. Segundo Carlos Machado, as federações independentes têm sido sistematicamente excluídas dos processos negociais. “O governo só fala com sindicatos afetos à CGTP e à UGT, desprezando por completo as federações e os sindicatos independentes”, acusou, acrescentando que existem propostas concretas já apresentadas “mas sem qualquer resposta”.
+  Gerçek (GT) : ('Fairness_and_equality', 'Policy_prescription_and_evaluation', 'Quality_of_life')
+  Tahmin      : ('Fairness_and_equality',)
+--------------------------------------------------------------------
+Paragraf 179 [PT - PT_TRAIL_41.txt]: Ainda assim, o responsável admite que o impacto da greve varia consoante os setores e regiões, tendo em conta também o peso financeiro para os trabalhadores. “Estamos satisfeitos com o número que temos até agora, mas entendemos que uma greve também pesa no bolso dos trabalhadores”, referiu. Dados preliminares apontavam, durante a manhã, para uma adesão na casa dos 65%, dado que foi posteriormente confirmado pela Fesinap.
+  Gerçek (GT) : ('Economic', 'Quality_of_life')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 180 [PT - PT_TRAIL_41.txt]: Quanto ao diálogo institucional, o dirigente sindical diz que este tem sido praticamente inexistente. “Diálogo com o governo não há”, afirmou, referindo que a última reunião ocorreu ainda antes da queda do anterior executivo. Desde então, apesar de vários pedidos, a federação não voltou a ser recebida. Perante este cenário, a Fesinap não exclui novas formas de luta caso as reivindicações continuem sem resposta. “Sempre que entendermos que as nossas questões colocadas, não têm resposta, nós agiremos da maneira que os nossos associados e os trabalhadores que nos apoiam entenderem”, concluiu Carlos Machado.
+  Gerçek (GT) : ('Fairness_and_equality', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Policy_prescription_and_evaluation', 'Quality_of_life')
+--------------------------------------------------------------------
+Paragraf 181 [PT - PT_TRAIL_51.txt]: Sindicato dos Técnicos de Migração alerta Belém para discurso de ódio contra imigrantes e pede reforço da AIMA nos consulados
+  Gerçek (GT) : ('Security_and_defense',)
+  Tahmin      : ('Morality', 'Security_and_defense')
+--------------------------------------------------------------------
+Paragraf 182 [PT - PT_TRAIL_51.txt]: Do discurso de ódio a lugares vagos nos consulados há dois anos: o STM reuniu com a Presidência da República e defendeu cooperação com a CPLP para fixar quadros qualificados.
+  Gerçek (GT) : ('Morality', 'Security_and_defense')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 183 [PT - PT_TRAIL_51.txt]: O Sindicato dos Técnicos de Migração (STM) manifestou esta segunda-feira à Presidência da República a sua preocupação com o aumento do discurso de ódio contra imigrantes e defendeu mais cooperação para o desenvolvimento nos países lusófonos para fixar quadros qualificados.
+  Gerçek (GT) : ('Fairness_and_equality', 'Morality')
+  Tahmin      : ('Policy_prescription_and_evaluation',)
+--------------------------------------------------------------------
+Paragraf 184 [PT - PT_TRAIL_51.txt]: “Estamos preocupados, obviamente, com o clima de crispação contra a população imigrante” e “manifestámos a nossa preocupação quanto ao discurso de ódio que se está a difundir” em Portugal, afirmou à Lusa a presidente do STM, Manuela Niza, no final de uma reunião em Belém com assessoras do Presidente para os assuntos internacionais e sociais.
+  Gerçek (GT) : ('Morality', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence',)
+--------------------------------------------------------------------
+Paragraf 185 [PT - PT_TRAIL_51.txt]: As preocupações com a imigração regular, o reforço de quadros da Agência para a Integração, Migrações e Asilo na rede consular portuguesa e a criação de uma carreira especial foram outros dos alertas feitos pelo STM, que apresentou à Presidência um projeto de reforço da cooperação com os países lusófonos, que permita fixar quadros qualificados nesses países.
+  Gerçek (GT) : ('External_regulation_and_reputation', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('External_regulation_and_reputation', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 186 [PT - PT_TRAIL_51.txt]: “Levámos à Presidência da República o nosso projeto de cooperação para o desenvolvimento junto dos países da CPLP com base no projeto de mobilidade entre estes países e que permita não apenas uma migração consciente e regulada, mas também a possibilidade da fixação desta população muito jovem nos seus próprios países de origem”, explicou Manuela Niza.
+  Gerçek (GT) : ('External_regulation_and_reputation', 'Policy_prescription_and_evaluation')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence',)
+--------------------------------------------------------------------
+Paragraf 187 [PT - PT_TRAIL_51.txt]: Nestes casos, o objetivo é fazer com que a “imigração não seja uma obrigação, mas uma decisão feita com o espírito de ir regular para Portugal, e não com a pressão económica por não ter solução no seu próprio país”, acrescentou.
+  Gerçek (GT) : ('Capacity_and_resources', 'Economic', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('External_regulation_and_reputation',)
+--------------------------------------------------------------------
+Paragraf 188 [PT - PT_TRAIL_51.txt]: Na reunião, “que correu muito bem”, o sindicato pediu o reforço de meios para os funcionários da AIMA, com uma melhoria de condições.
+  Gerçek (GT) : ('Capacity_and_resources',)
+  Tahmin      : ('Quality_of_life',)
+--------------------------------------------------------------------
+Paragraf 189 [PT - PT_TRAIL_51.txt]: Há a “necessidade imperiosa de termos uma carreira especial”, porque o “assunto da migração não é um assunto que se esgota e é uma questão internacional que não é só de Portugal”, pelo que “a especificidade das funções está mais do que comprovada”, a par de outras carreiras especiais na função pública, afirmou.
+  Gerçek (GT) : ('External_regulation_and_reputation', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Capacity_and_resources', 'Economic', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 190 [PT - PT_TRAIL_51.txt]: Por outro lado, para assegurar “uma imigração regular, como defende o Governo, só é possível através de uma ação junto das representações portuguesas no estrangeiro”, mas há “cerca de dois anos que estão desertos cinco lugares para o que se chamava na altura oficiais de ligação” nos consulados.
+  Gerçek (GT) : ('External_regulation_and_reputation', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Capacity_and_resources', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 191 [PT - PT_TRAIL_51.txt]: “Há lugares por ocupar para oficiais de ligação [da AIMA] ou de conselheiros de imigração, funções que estão consignadas na nossa lei orgânica, num claro desrespeito para com os profissionais da AIMA”, afirmou.
+  Gerçek (GT) : ('Capacity_and_resources', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence',)
+--------------------------------------------------------------------
+Paragraf 192 [PT - PT_TRAIL_51.txt]: Caberá a estes conselheiros a “organização da imigração a montante”, particularmente em países emissores de migrantes para Portugal, explicou Manuela Niza.
+  Gerçek (GT) : ('External_regulation_and_reputation', 'Legality_Constitutionality_and_jurisprudence')
+  Tahmin      : ('Capacity_and_resources', 'Legality_Constitutionality_and_jurisprudence', 'Policy_prescription_and_evaluation')
+--------------------------------------------------------------------
+Paragraf 193 [RU - RU_TRAIL_11.txt]: Австралия официально подтвердила наступление Эль-Ниньо
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 194 [RU - RU_TRAIL_11.txt]: Метеорологическое бюро Австралии официально объявило о том, что явление Эль-Ниньо — феномен, связанный с более жаркими и засушливыми условиями в стране — теперь зафиксировано в тропической части Тихого океана, передает агентство Kazinform со ссылкой на Reuters.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 195 [RU - RU_TRAIL_11.txt]: Температура поверхности моря в регионе превысила пороговые значения Эль-Ниньо, и все атмосферные показатели соответствовали этому явлению.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 196 [RU - RU_TRAIL_11.txt]: Ведомство предупреждает, что Эль-Ниньо может усилиться во второй половине 2026 года и стать одним из самых сильных за последние семь десятилетий.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 197 [RU - RU_TRAIL_11.txt]: «Усиление погодных условий принесет чрезмерные дожди в Америку и жаркую, сухую погоду в Азию, где посевы уже нарушены, что вызывает опасения по поводу запасов продовольствия в самом густонаселенном регионе мира», — говорится в заявлении бюро метеорологии.
+  Gerçek (GT) : ('Capacity_and_resources',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 198 [RU - RU_TRAIL_11.txt]: Согласно оценкам метеорологов, примерно половина климатических моделей прогнозирует, что нынешнее явление может войти в число самых мощных эпизодов с 1950 года.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 199 [RU - RU_TRAIL_11.txt]: Эль-Ниньо, характеризующееся аномальным потеплением поверхностных вод в центральной и восточной частях Тихого океана, оказывает заметное влияние на климат Австралии. Как отмечают специалисты, оно приводит к уменьшению количества осадков в зимне-весенний период, особенно на востоке страны, а также способствует росту дневных температур на ее юге.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 200 [RU - RU_TRAIL_11.txt]: Это погодное явление особенно пагубно сказывается на Австралии, поскольку влияет на сельскохозяйственное производство в стране, которая входит в число крупнейших в мире экспортеров пшеницы, сахара и говядины.
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 201 [RU - RU_TRAIL_11.txt]: Данные показывают, что за последние 70 лет в стране постепенно участились случаи экстремальной жары.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 202 [RU - RU_TRAIL_11.txt]: В значительной части страны сезоны лесных пожаров удлинились, а океаны вокруг Австралии нагреваются быстрее, чем в предыдущие десятилетия.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 203 [RU - RU_TRAIL_11.txt]: Последнее явление Эль-Ниньо, наблюдавшееся в стране в 2023–2024 годах, привело к самому засушливому трехмесячному периоду за всю историю наблюдений.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 204 [RU - RU_TRAIL_11.txt]: Напомним, в начале месяца ООН предупреждала о мощном Эль-Ниньо в ближайшие недели.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 205 [RU - RU_TRAIL_21.txt]: Брюссель оштрафовал AliExpress на 550 млн евро за нарушение закона о цифровых услугах
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 206 [RU - RU_TRAIL_21.txt]: Европейская комиссия наложила на торговую платформу AliExpress штраф в размере 550 миллионов евро за нарушение требований Закона ЕС о цифровых услугах (DSA). По мнению регулятора, компания не обеспечила должную защиту пользователей от продажи незаконных, опасных и контрафактных товаров.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 207 [RU - RU_TRAIL_21.txt]: Расследование показало, что предприятие AliExpress ненадлежащим образом оценивало риски, связанные с распространением запрещенной продукции на своей платформе, сообщила в понедельник, 20 июля, пресс-служба Еврокомиссии.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 208 [RU - RU_TRAIL_21.txt]: В частности, компания якобы переоценила эффективность собственных систем модерации, не обеспечила достаточное количество сотрудников для проверки товаров и не учла влияние алгоритмов рекомендаций и рекламы, которые способствовали продвижению незаконной продукции.
+  Gerçek (GT) : ('Capacity_and_resources',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 209 [RU - RU_TRAIL_21.txt]: По данным Еврокомиссии, на платформе продолжали продаваться поддельные товары, опасные игрушки и косметика, причем даже после выявления такие товары нередко оставались в продаже еще несколько недель.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 210 [RU - RU_TRAIL_21.txt]: Кроме того, комиссия установила, что AliExpress недостаточно эффективно наказывал продавцов, нарушавших правила. Многие из них продолжали торговать запрещенной продукцией даже после применения санкций. Проверки соответствия товаров требованиям безопасности также оказалось легко обойти, намеренно указывая неверную категорию товара, посчитали чиновники.
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 211 [RU - RU_TRAIL_21.txt]: При определении размера штрафа Еврокомиссия учла характер нарушений, их влияние на пользователей в странах ЕС и продолжительность — нарушения продолжались как минимум до июня 2025 года. В то же время были приняты во внимание и смягчающие обстоятельства.
+  Gerçek (GT) : ('Crime_and_punishment',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 212 [RU - RU_TRAIL_21.txt]: AliExpress должен до 20 октября 2026 года представить Еврокомиссии план по устранению выявленных нарушений. Если компания не выполнит требования регулятора, ей могут грозить дополнительные периодические штрафы.
+  Gerçek (GT) : ('Legality_Constitutionality_and_jurisprudence',)
+  Tahmin      : ('Crime_and_punishment',)
+--------------------------------------------------------------------
+Paragraf 213 [RU - RU_TRAIL_21.txt]: Официальное расследование в отношении AliExpress Еврокомиссия начала в марте 2024 года. Оно касалось соблюдения требований DSA в сфере оценки рисков, модерации контента, прозрачности рекламных и рекомендательных алгоритмов, проверки продавцов и доступа исследователей к данным.
+  Gerçek (GT) : ()
+  Tahmin      : ('Legality_Constitutionality_and_jurisprudence',)
+--------------------------------------------------------------------
+Paragraf 214 [RU - RU_TRAIL_21.txt]: Получить комментарии AliExpress пока не удалось.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 215 [RU - RU_TRAIL_31.txt]: У переболевших COVID выявили новое последствие инфекции
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 216 [RU - RU_TRAIL_31.txt]: Перенесшие COVID-19 страдают от повреждения глазных нервов
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 217 [RU - RU_TRAIL_31.txt]: У переболевших COVID-19 обнаружено еще одно осложнение — у них повреждены нервы глаз. Об этом пишут зарубежные медицинские журналы.
+  Gerçek (GT) : ()
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 218 [RU - RU_TRAIL_31.txt]: «Специальные исследования показали снижение плотности нервных волокон роговицы и нарушения реакции зрачков на свет», — цитирует результаты исследования argumenti.ru. Согласно гипотезе ученых, причиной этого осложнения может быть хроническое воспаление нервной системы после COVID.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 219 [RU - RU_TRAIL_31.txt]: Исследователи говорят, что проблема при обычном осмотре у офтальмолога диагностируется не обязательно. При этом люди могут годами страдать от светочувствительности, быстрой усталости глаз, затуманивания зрения. Кроме того, пациенты жалуются на головные боли и дискомфорт при работе за компьютером.
+  Gerçek (GT) : ('Health_and_safety',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 220 [RU - RU_TRAIL_31.txt]: Отмечается, что выборка пациентов для исследования была небольшой, поэтому пока неизвестно, насколько распространены такие осложнения. Эффективного лечения пока не найдено. Об этом пишут специализированные издания.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 221 [RU - RU_TRAIL_31.txt]: COVID-19 впервые был выявлен в декабре 2019 года в китайском городе Ухань. В марте 2020 года Всемирная организация здравоохранения (ВОЗ) объявила вспышку пандемией. По данным на 20 июля 2026 года, в России зафиксировано 23 014 969 случаев заражения коронавирусом COVID-19. Количество подтвержденных случаев полного излечения от вируса на эту дату — 22 458 308. Общее число смертей от коронавирусной инфекции — 400 023 человека.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 222 [RU - RU_TRAIL_31.txt]: В активной фазе болезни находятся 156 638 человек, в критическом состоянии заболевших нет.
+  Gerçek (GT) : ()
+  Tahmin      : ('Health_and_safety',)
+--------------------------------------------------------------------
+Paragraf 223 [RU - RU_TRAIL_41.txt]: Главное из выступления Владимира Путина на совещании по экономическим вопросам
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 224 [RU - RU_TRAIL_41.txt]: Президент РФ Владимир Путин на совещании с правительством по экономическим вопросам охарактеризовал состояние ключевых отраслей российской экономики как устойчивое. Что еще сказал российский лидер — в материале Финансов Mail.
+  Gerçek (GT) : ()
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 225 [RU - RU_TRAIL_41.txt]: Глава государства заявил, что трудности, создаваемые для России на топливном рынке, являются временными и не способны повлиять на экономическую динамику. Финансы Mail собрали основные тезисы выступления президента, озвученные им на совещании по экономическим вопросам.
+  Gerçek (GT) : ('Capacity_and_resources', 'Economic')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 226 [RU - RU_TRAIL_41.txt]: Устойчивость состояния ключевых отраслей отечественной экономики была отмечена президентом: «Сразу же в начале нашего совещания отмечу, что состояние отечественной экономики, отраслей экономики, ее ключевых отраслей устойчиво».
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 227 [RU - RU_TRAIL_41.txt]: Одним из главных факторов роста ВВП стал внутренний спрос, «как со стороны государства, так и бизнеса, граждан».
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 228 [RU - RU_TRAIL_41.txt]: По данным Минэкономразвития, ВВП России в мае вырос на 0,3%, а по итогам первых пяти месяцев 2026 года — на 0,2%: «По оценке Минэкономразвития ВВП России в мае рос скромными темпами, но все-таки рос, находится в позитивной зоне — 0,3%. А всего за первые 5 месяцев текущего года прирост составил 0,2%».
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 229 [RU - RU_TRAIL_41.txt]: «Сейчас важнейшая задача — запустить новый инвестиционный цикл, стимулировать структурные изменения в отечественной экономике. Некоторые новые решения на этот счет мы сейчас обсудим отдельно», — отметил президент.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 230 [RU - RU_TRAIL_41.txt]: Обсуждение изменений в экономике РФ продолжится на Совете по стратегическому развитию и нацпроектам, который состоится в августе: «Продолжим это обсуждение и придем, надеюсь, уверен даже, к определенным договоренностям», — подчеркнул Путин.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 231 [RU - RU_TRAIL_41.txt]: Отмечается ускорение динамики банковского кредитования: «Имею в виду ипотечные кредиты, кредиты предприятиям, организациям, реальному сектору экономики. Объемы таких банковских портфелей растут».
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 232 [RU - RU_TRAIL_41.txt]: Владимир Путин подчеркнул, что отмечаются «внешние попытки дестабилизировать ситуацию в топливно-энергетическом комплексе, в некоторых других секторах».
+  Gerçek (GT) : ('Security_and_defense',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 233 [RU - RU_TRAIL_41.txt]: Российский глава государства выразил уверенность во временном характере трудностей, создаваемых для России на рынке топлива: «При этом вновь хочу подчеркнуть, трудности, которые нам создают на топливном рынке, носят безусловно временный характер и не в состоянии повлиять экономическую динамику».
+  Gerçek (GT) : ('External_regulation_and_reputation',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 234 [RU - RU_TRAIL_41.txt]: Государственные финансы России, по словам президента РФ, «сохраняют устойчивость».
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 235 [RU - RU_TRAIL_41.txt]: В июне федеральный бюджет России «был исполнен с профицитом», который составил 196 млрд рублей: «Прибавили как нефтегазовые доходы, так и поступления бюджета, которые не связаны с нефтегазовым сектором», — отметил он.
+  Gerçek (GT) : ('Economic',)
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 236 [RU - RU_TRAIL_41.txt]: Ненефтегазовые доходы бюджета во втором квартале текущего года превысили показатель аналогичного периода прошлого года более чем на четверть: «Эти так называемые ненефтегазовые доходы во втором квартале текущего года оказались более чем на четверть выше, чем за тот же период прошлого года».
+  Gerçek (GT) : ()
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 237 [RU - RU_TRAIL_41.txt]: Поступило поручение обеспечить дополнительную поддержку бюджетам российских регионов: «Нужно в этой связи, конечно, обеспечить дополнительную поддержку субъектам Федерации, их бюджетам, чтобы гарантировать выполнение обязательств государства на уровне регионов и муниципалитетов. И, конечно, чтобы продолжить реализацию программ развития на местах».
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 238 [RU - RU_TRAIL_41.txt]: Консолидированные бюджеты субъектов Федерации в первом полугодии исполнены с дефицитом: «Что касается консолидированных бюджетов субъектов Федерации, то они в первом полугодии исполнены с дефицитом — примерно так же, как и в первом полугодии прошлого года».
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 239 [RU - RU_TRAIL_41.txt]: Президент считает целесообразным поддержать новые инициативы «Единой России» по переносу сроков погашения бюджетных кредитов регионов: «Коллеги из "Единой России" выступили с новым предложением. Оно касается бюджетных кредитов, которые регионы планируют погасить в следующие три года, то есть с 2027 по 2029 годы. Их срок погашения также предлагается перенести, но уже за пределы 2030 года».
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 240 [RU - RU_TRAIL_41.txt]: Правительству поручено подготовить соответствующие документы и принять необходимые изменения в осеннюю сессию: «Я знаю, что депутаты от "Единой России" с Минфином работали по этому направлению, и прошу правительство подготовить соответствующие проекты нормативных документов, чтобы вместе с депутатами Государственной думы, но, наверное, уже нового созыва в ближайшую осеннюю сессию принять эти изменения», — обратил внимание Путин.
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 241 [RU - RU_TRAIL_41.txt]: Он также сообщил, что в июне по инициативе «Единой России» было принято решение о переносе срока погашения задолженности регионов по бюджетным кредитам с 2026 на 2030 год: «Это означает, что в распоряжении регионов — только в текущем году — появляется дополнительно свыше 100 млрд рублей», — заключил российский президент.
+  Gerçek (GT) : ('Policy_prescription_and_evaluation',)
+  Tahmin      : ('Economic',)
+--------------------------------------------------------------------
+Paragraf 242 [RU - RU_TRAIL_51.txt]: Стало известно о подготовке США к расширению операции против Ирана
+  Gerçek (GT) : ('External_regulation_and_reputation',)
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 243 [RU - RU_TRAIL_51.txt]: WSJ: США наращивают военное присутствие на Ближнем Востоке
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 244 [RU - RU_TRAIL_51.txt]: США наращивают военное присутствие на Ближнем Востоке. Об этом сообщила газета The Wall Street Journal (WSJ) со ссылкой на источники.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 245 [RU - RU_TRAIL_51.txt]: «Соединенные Штаты перебрасывают на Ближний Восток дополнительные силы, медицинский персонал и вооружения», — говорится в публикации.
+  Gerçek (GT) : ()
+  Tahmin      : ('External_regulation_and_reputation',)
+--------------------------------------------------------------------
+Paragraf 246 [RU - RU_TRAIL_51.txt]: Издание утверждает, что за прошедшую неделю Вашингтон перебросил в регион силы специальных операций и разместил эскадрильи истребителей на базах по всему Ближнему Востоку. По информации журналистов, это делается для того, чтобы предоставить президенту США Дональду Трампу более широкие возможности для силового ответа «на фоне рассмотрения вопроса о расширении конфликта с Ираном».
+  Gerçek (GT) : ('External_regulation_and_reputation', 'Political')
+  Tahmin      : ()
+--------------------------------------------------------------------
+Paragraf 247 [RU - RU_TRAIL_51.txt]: В начале июля Трамп обсуждал ситуацию вокруг Ирана с президентом России Владимиром Путиным. В ходе телефонного разговора российский лидер выразил надежду, что переговорный процесс на основе меморандума о взаимопонимании между США и Ираном позволит сторонам найти развязки по ключевым вопросам урегулирования. Кроме того, Путин заявил, что Москва готова содействовать деэскалации конфликта и установлению стабильности в регионе.
+  Gerçek (GT) : ('Political',)
+  Tahmin      : ('Political',)
+--------------------------------------------------------------------
+Paragraf 248 [RU - RU_TRAIL_51.txt]: Спустя пару недель после разговора с Путиным Трамп заявил, что США далеки от завершения военной операции в Иране. Кроме того, он сообщил, что американские военные могут атаковать объект, который Тегеран, предположительно, использует для разработки ядерного оружия.
+  Gerçek (GT) : ('Security_and_defense',)
+  Tahmin      : ('External_regulation_and_reputation', 'Political')
+--------------------------------------------------------------------
+Paragraf 249 [RU - RU_TRAIL_51.txt]: Ранее солдаты США, выжившие после удара иранского «Шахеда», обвинили своих генералов.
+  Gerçek (GT) : ()
+  Tahmin      : ()
+--------------------------------------------------------------------
