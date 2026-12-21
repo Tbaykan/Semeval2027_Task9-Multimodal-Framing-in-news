@@ -1,3 +1,5 @@
+[English](README.md) | **Türkçe**
+
 SemEval-2027 Task 9: Analysis of Multimodal Framing in the News
 
 Dört dildeki (EN, BG, PT, RU) haber metinlerinde (Alt Görev 1) ve eşlik eden görsellerde (Alt Görev 2a ve 2b) 14 medya çerçevesini tahmin eden deneysel kod, önbellek ve raporlama paketi.
