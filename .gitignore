@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Model ağırlıkları, önbellekler ve olasılık dizileri
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npy
+*.npz
+
+# Ham veri setleri ve sıkıştırılmış arşivler
+*.rar
+*.zip
+*.tar.gz
+*.7z
+data4LangBatch/
+trialdata/
+traindata/
+traindataTask2/
+
+# IDE ve işletim sistemi dosyaları
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Geçici LaTeX derleme çıktıları
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
